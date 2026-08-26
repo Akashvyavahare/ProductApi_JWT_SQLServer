@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "tsJmxTr6nBaf7Kzk4kdYcsfy22nYd6C+o2q/TksDiqA=",
+  "Source": "ProductApi_JWT_SQLServer",
+  "BasePath": "_content/ProductApi_JWT_SQLServer",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
